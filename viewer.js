@@ -145,9 +145,9 @@ function start() {
   const loader = new GLTFLoader();
   loader.setMeshoptDecoder(MeshoptDecoder);
   let loaded = 0;
-  const partNames = ['part-00.bin', 'part-01.bin', 'part-02.bin', 'part-03.bin', 'part-04.bin', 'part-05.bin', 'part-06.bin', 'part-07.bin', 'part-08.bin', 'part-09.bin', 'part-10.bin', 'part-11.bin', 'part-12.bin'];
+  const partNames = ["part-00.bin", "part-01.bin", "part-02.bin", "part-03.bin", "part-04.bin", "part-05.bin", "part-06.bin", "part-07.bin", "part-08.bin", "part-09.bin", "part-10.bin", "part-11.bin", "part-12.bin"];
   const model = Promise.all(partNames.map(async (name) => {
-    const response = await fetch('./model/' + name);
+    const response = await fetch('./model-v3/' + name);
     if (!response.ok) throw new Error('Model part unavailable');
     const data = await response.arrayBuffer();
     loaded += 1;
