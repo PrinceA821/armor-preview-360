@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="description" content="双面战甲上色模型，拖动查看任意角度。">
+  <title>双面战甲 · 360° 预览</title>
+  <link rel="stylesheet" href="./viewer.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+  <script type="module" src="./viewer.js?v=2"></script>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="title"><span class="mark" aria-hidden="true"></span><h1>双面战甲</h1></div>
+      <p class="mode">360° 模型预览</p>
+    </header>
+    <section id="stage" class="stage" aria-label="双面战甲三维模型">
+      <img id="poster" src="./preview.webp" alt="双面战甲正面上色效果">
+      <div id="canvas-slot"></div>
+      <p id="status" role="status">正在加载模型…</p>
+    </section>
+    <footer>
+      <p>拖动旋转<span aria-hidden="true"> · </span>双指缩放</p>
+      <div class="controls">
+        <button id="spin" type="button" aria-pressed="false" disabled>自动旋转</button>
+        <button id="reset" type="button" disabled>回到正面</button>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
